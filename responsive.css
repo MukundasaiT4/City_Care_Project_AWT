@@ -1,0 +1,10 @@
+/* Specific styles for very small screens (Smart Watches) */
+@media (max-width: 280px) {
+  .sidebar, .nav-links, .detailed-stats {
+    display: none; /* Hide non-essential UI */
+  }
+  .sos-button {
+    width: 100%;
+    font-size: 1.5rem;
+  }
+}
